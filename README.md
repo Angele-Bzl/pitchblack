@@ -1,7 +1,6 @@
 # Pitchblack
 ### Will you dare explore the darkness ?
-<img width="1425" height="947" alt="image" src="https://github.com/user-attachments/assets/24af2b78-9294-4b2b-b35e-20f12ba13566" />
-
+![](screenshot.png)
 This project was created as a [sunday sites cafe enjoyement](https://sundaysites.cafe/)    
 Sunday sites cafe was a weekly challenge with strict rules :    
 - Only HTML and CSS
